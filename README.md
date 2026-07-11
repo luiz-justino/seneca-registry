@@ -22,17 +22,6 @@ itself, see the [senecajs.org](http://senecajs.org) site.
 
 Supports Seneca versions **3.x** and above.
 
-## Support
-
-If you're using this module, feel free to contact me on twitter if you
-have any questions! :) [@rjrodger](http://twitter.com/rjrodger)
-
-[![Gitter chat](https://badges.gitter.im/rjrodger/seneca-registry.png)](https://gitter.im/rjrodger/seneca-registry)
-
-[![Build Status](https://travis-ci.org/rjrodger/seneca-registry.png?branch=master)](https://travis-ci.org/rjrodger/seneca-registry)
-
-[Annotated Source Code](http://senecajs.github.io/seneca-registry/doc/registry.html).
-
 ## Install
 
 ```sh
